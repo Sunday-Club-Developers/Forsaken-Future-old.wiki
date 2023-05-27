@@ -1,6 +1,6 @@
 Sunday Club Developers
 Last edited 27.05.2023.
-
+### _**This is still a doc under construction**_
 
 F# orsaken-Future Game Design Doc
 
@@ -11,3 +11,4 @@ living where the descendants from the original people who lived in the different
 
 
 # Game Style:
+3rd Person Survival game, with Inventories, chests, looting, crafting, harvest, and more
