@@ -7,7 +7,7 @@ Last edited 27.05.2023.
 ## Storyline/Overview
 
 The game is set to distance future where the world has been destroyed by humans and environmental side effects, Earth is left with 4 different Tribes 
-living where the descendants from the original people who lived in the different parts that is left of the world.Every Biome has its own resources you will only find there, In the North the cold Taiga, In the south the Desert Wasteland, In the west the overgrown Grasslands, in the East the moisture Jungle.
+living where the descendants from the original people who lived in the different parts that is left of the world.Every Biome has its own resources you will only find there, In the North Atina Snow Plains, In the south The Unknown Wasteland, In the west the Coyote Savanna, in the East Laasha Jungle.
 
 
 # Game Genre:
