@@ -39,8 +39,14 @@ Every Tribe will have 5 classes with 5 different characters, these preferably wi
 classes will be:
 
 Scoundrel
+
 Doc
+
 originator
+
 Farmer
+
 Rouge
+
+
 
