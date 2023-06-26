@@ -34,4 +34,13 @@ there should also be quests for the player by placed AI's in the world, so when 
 Resources like food, water, oil, gold, parts of engineering, clothes, things to build weapons, armor and other stuff from.This should also include scrap and junk found around the level.
 
 
-## 
+## Characters
+Every Tribe will have 5 classes with 5 different characters, these preferably with 3 or 5 different skins.
+classes will be:
+
+Scoundrel
+Doc
+originator
+Farmer
+Rouge
+
