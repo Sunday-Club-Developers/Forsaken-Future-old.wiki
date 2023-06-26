@@ -4,13 +4,10 @@ Last edited 27.05.2023.
 
 # Forsaken-Future Game Design Doc
 
-## Storyline/Overview
+### Project Description
 
 The game is set to distance future where the world has been destroyed by humans and environmental side effects, Earth is left with 4 different Tribes 
 living where the descendants from the original people who lived in the different parts that is left of the world.Every Biome has its own resources you will only find there, In the North Atina Snow Plains, In the south The Unknown Wasteland, In the west the Coyote Savanna, in the East Laasha Jungle.
-
-
-# Game Genre:
 3rd Person Survival game, with Inventories, chests, looting, crafting, harvest, and more
 
 # Game Movement:
@@ -34,4 +31,7 @@ then after selection you will spawn in the right area and the main town of the t
 there should also be quests for the player by placed AI's in the world, so when the quest is done you get rewarded with something useful for further game.
 
 ## Resources to fetch or gain in game
-Resources like food, water, oil, gold, parts of engineering, clothes, things to build weapons, armor and other stuff from.
+Resources like food, water, oil, gold, parts of engineering, clothes, things to build weapons, armor and other stuff from.This should also include scrap and junk found around the level.
+
+
+## 
