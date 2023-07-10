@@ -35,18 +35,33 @@ Resources like food, water, oil, gold, parts of engineering, clothes, things to 
 
 
 ## Characters
+
+Every player will spawn into random nowhere and need to make their way from there to find tribes to join or not, but joining tribes will be better and faster leveling.
+
+
 Every Tribe will have 5 classes with 5 different characters, these preferably with 3 or 5 different skins.
 classes will be:
 
-Scoundrel
+Scoundrel:
+Basic lightweight character, much stamina but low Damage tolerance.few attacks, this one is the Gatherer class wich goes hunting for resources.
 
-Doc
+Healer
+special character with healer knowledge, getting a book with reciept of different stuff to make for mending damage and fix broken limbs.
+limited on attacks
 
-originator
+originator:
+Engineer type of character, low stamina, but high damage tolerance.Getting book of crafting.
+multiple attacs
 
-Farmer
+Farmer:
+Special character with farming knowledge, getting a book of farming and plants.
+2 or 3 attacks
 
-Rouge
+Rouge:
+The warior class, great stamina and damage dealing, also able to take harder damage.
+Multiple special attacks
+
+
 
 
 
