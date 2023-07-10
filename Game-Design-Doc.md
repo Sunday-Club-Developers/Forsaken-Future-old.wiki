@@ -26,8 +26,8 @@ it should be semi-realistic but also a bit sci-fi, as this is non explored futur
 ### GamePlay
 open the game and you will be presented with the choice to either host a game or join a game, there will also be dedicated servers wich you can join and this binaries should be released so people can host their own dedicated servers. But also listen server should be allowed but then have a max players that would work.
 
-you will spawn in server and be presented with a menu of what tribe to join. When you choosen your tribe you need to choose the class you will play, Each Tribe should have same classes for balance the game, tho the names of the classes can vary depending on what tribe you're in.
-then after selection you will spawn in the right area and the main town of the tribe. From there you need to carefully gain knowledge and experience to level yourself further in the proffesion you have choosed, learn how to craft stuff, harvest stuff, use of weapons, modify weapons, modify vehicles and equipments to the better and build a comunity and choose to fight or trade for resources.
+you will spawn in server Randomly in the world, if you seek up a tribe you can select a class to train for , Each Tribe should have same classes for balance the game, tho the names of the classes can vary depending on what tribe you're in.
+you need to carefully gain knowledge and experience to level yourself further in the proffesion you have choosed, learn how to craft stuff, harvest stuff, use of weapons, modify weapons, modify vehicles and equipments to the better and build a comunity and choose to fight or trade for resources.
 there should also be quests for the player by placed AI's in the world, so when the quest is done you get rewarded with something useful for further game.
 
 ### Resources to fetch or gain in game
