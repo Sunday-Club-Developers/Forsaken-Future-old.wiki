@@ -101,3 +101,10 @@ feets
 both hands will be available on the players HUD.
 
 
+## Crafting:
+Crafting will happen at special crafting tables, these migh have different stuff depending on the table and what equipment the table got.
+
+todo: figure out how to gain the skill to craft.
+
+
+
