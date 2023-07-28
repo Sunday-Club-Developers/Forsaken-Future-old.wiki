@@ -107,4 +107,30 @@ Crafting will happen at special crafting tables, these migh have different stuff
 todo: figure out how to gain the skill to craft.
 
 
+## ITEMS:
+Very important thing in this game and will work together with characters equipment system, crafting tables and inventories.
+There will be a Parent Item that will be used also for backpacks, chests, crates and so on. from this one there will be made a child witch will be the Item_Master wich again will be the master of all the items in the players world, as weapons, craftable, plants to grow and harvest, tools to use, food and drinks and probably more.
+
+
+## Vehicles:
+
+The game should have different vehicles so the player can move a bit fast as this will be open world game and therefore big distances to move over.
+IF we are able todo so, we will also make some animals rideable like horses, mules, cows and maybe carts to hang on them.
+TODO: see if we want the vehicles to be able to attach items like weapons and gears.
+
+
+# World BIomes and Resources to find in the different biomes
+
+North:
+The Frostbreath Tundra,
+A cold and icy biome where frost, snow and ice is the main landscape with high mountains.
+In the North there is coal mines, ice production (that will be water for other biomes, or for food storage).
+
+South:
+The Unknown Wasteland,
+Dry and hot desert, with typical desert mountains and little vegetation, just some rare oasis here and there.
+In the South there is oil for gas production and gold mines.
+
+
+
 
