@@ -121,12 +121,12 @@ TODO: see if we want the vehicles to be able to attach items like weapons and ge
 
 # World BIomes and Resources to find in the different biomes
 
-North:
+## North:
 The Frostbreath Tundra,
 A cold and icy biome where frost, snow and ice is the main landscape with high mountains.
 In the North there is coal mines, ice production (that will be water for other biomes, or for food storage).
 
-South:
+## South:
 The Unknown Wasteland,
 Dry and hot desert, with typical desert mountains and little vegetation, just some rare oasis here and there.
 In the South there is oil for gas production and gold mines.
