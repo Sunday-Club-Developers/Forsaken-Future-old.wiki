@@ -62,6 +62,42 @@ The warior class, great stamina and damage dealing, also able to take harder dam
 Multiple special attacks
 
 
+## Inventory:
 
+Inventory will be made with an actor component, this will be so it can be attached to multiple inventorys as backpacks, bags, chest, crates, cupboards and so on.
+Important is that the backpack will also be its own actor that will be attached to player when in use and could be dropped and picked up again by another player. Still with the stuff in it.
+This way also players can Co-op with each other and help each other as tribe.
+
+
+## Personal Equipment:
+
+The game should also have an equipment system for armor and equipment to add to player for protection or for help.
+there will be following slots there:
+
+Head
+
+Face
+
+Neck
+
+Shoulders
+
+upper arms
+
+chest
+
+lower arms
+
+belt
+
+upper legs
+
+knees
+
+lower legs
+
+feets
+
+both hands will be available on the players HUD.
 
 
