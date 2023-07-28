@@ -132,5 +132,10 @@ Dry and hot desert, with typical desert mountains and little vegetation, just so
 In the South there is oil for gas production and gold mines.
 
 
+## West:
+Mankueni Rain Forest,
 
+
+East:
+Cantermeda Grasslands,
 
