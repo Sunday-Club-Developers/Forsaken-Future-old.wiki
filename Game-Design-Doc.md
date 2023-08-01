@@ -111,7 +111,8 @@ todo: figure out how to gain the skill to craft.
 Very important thing in this game and will work together with characters equipment system, crafting tables and inventories.
 There will be a Parent Item that will be used also for backpacks, chests, crates and so on. from this one there will be made a child witch will be the Item_Master wich again will be the master of all the items in the players world, as weapons, craftable, plants to grow and harvest, tools to use, food and drinks and probably more.
 
-
+![image](https://github.com/Sunday-Club-Developers/Forsaken-Future/assets/81038650/ec608c06-4dcb-418c-90c5-148e5504b117)
+example of how the items is gonna be, 3 things together to become a weapon (or a tool) when put together
 ## Vehicles:
 
 The game should have different vehicles so the player can move a bit fast as this will be open world game and therefore big distances to move over.
